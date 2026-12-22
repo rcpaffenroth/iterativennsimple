@@ -795,8 +795,8 @@ wheels = [
 
 [[package]]
 name = "generatedata"
-version = "0.5.0"
-source = { git = "https://github.com/rcpaffenroth/generatedata.git?branch=develop#1f0b388a841e2c6eeb84402de108c6e242f28038" }
+version = "0.0.0+see.git.tag"
+source = { git = "https://github.com/rcpaffenroth/generatedata.git?tag=v0.5.3#6fda62eaf6c7a2a9e7b9cb020cc8ae0792acd05a" }
 dependencies = [
     { name = "anywidget" },
     { name = "huggingface-hub" },
@@ -1098,7 +1098,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "click", specifier = ">=8.1,<9" },
-    { name = "generatedata", git = "https://github.com/rcpaffenroth/generatedata.git?branch=develop" },
+    { name = "generatedata", git = "https://github.com/rcpaffenroth/generatedata.git?tag=v0.5.3" },
     { name = "ipykernel", specifier = ">=6.29,<7" },
     { name = "ipympl", specifier = ">=0.9,<1" },
     { name = "jupyterlab", specifier = ">=4.3,<5" },
