@@ -41,8 +41,7 @@ testpaths = [
 ]
 
 [tool.uv.sources]
-#generatedata = { git = "https://github.com/rcpaffenroth/generatedata.git", tag = "v0.4.3" }
-generatedata = { git = "https://github.com/rcpaffenroth/generatedata.git", branch = "develop" }
+generatedata = { git = "https://github.com/rcpaffenroth/generatedata.git", tag = "v0.5.3" }
 
 [tool.uv]
 default-groups = []
